@@ -252,4 +252,4 @@ This is a fan project, not affiliated with or endorsed by the rights holders of 
 
 ## License
 
-MIT for the code (see `LICENSE`). The license does not cover the included audio excerpt.
+MIT for the code (see `LICENSE`). No film audio is included or licensed.
