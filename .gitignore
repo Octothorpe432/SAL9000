@@ -1,0 +1,20 @@
+.venv/
+venv_rocm/
+__pycache__/
+*.pyc
+.env
+*.pth
+*.pt
+*.safetensors
+*.mp3
+*.mp4
+Models/
+voice_dataset/
+reference_audio/
+ack_cache/
+*.svg
+sal_crash.log
+
+# Audio stays out of the repo, except the one short reference clip
+*.wav
+sal_ref_short.*
