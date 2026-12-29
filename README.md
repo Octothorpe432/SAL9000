@@ -11,7 +11,6 @@ Press a key, talk, and SAL answers out loud in a cloned version of her voice, in
 ![GPU](https://img.shields.io/badge/GPU-AMD%20ROCm-FF5FA8?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-FF5FA8?style=flat-square)
 
-<!-- When you have a screenshot, save it as docs/screenshot.png and remove the comment markers on the next line -->
 <img width="2056" height="1407" alt="screenshot" src="docs/screenshot.png" />
 
 
